@@ -12,4 +12,4 @@ Allow: /
 User-agent: ClaudeBot
 Allow: /
 
-Sitemap: https://hctoliv.github.io/alex-visagista/sitemap.xml
+Sitemap: https://alexvisagismo.com.br/sitemap.xml
